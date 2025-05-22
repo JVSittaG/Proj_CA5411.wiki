@@ -9,6 +9,7 @@ dados$x7 <- as.numeric(dados$x7)
 dados$x1 <- as.numeric(dados$x1)
 ```
 
+Exercício A:
 
 ```r
 #A)

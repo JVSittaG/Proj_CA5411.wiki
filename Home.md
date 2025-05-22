@@ -10,7 +10,8 @@ dados$x1 <- as.numeric(dados$x1)
 ```
 
 
-```#A)
+```r
+#A)
 # Média
 mean_x1 <- mean(dados$x1)
 mean_x7 <- mean(dados$x7)

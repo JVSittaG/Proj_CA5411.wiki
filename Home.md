@@ -42,3 +42,15 @@ cat("Variância:", var_x7, "\n")
 cat("Desvio Padrão:", sd_x7, "\n")
 cat("Mediana:", median_x7, "\n")
 ```
+
+
+Exercicio B:
+
+```r
+#B)
+# Histograma de x1
+hist(dados$x1, main = "Histograma de x1", xlab = "x1", col = "lightblue", border = "black")
+
+# Histograma de x7
+hist(dados$x7, main = "Histograma de x7", xlab = "x7", col = "lightgreen", border = "black")
+```

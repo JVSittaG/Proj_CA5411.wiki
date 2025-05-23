@@ -59,7 +59,7 @@ print(ggplot(dados, aes(x = x1)) +
  #Cria o grafico
  geom_histogram(binwidth = 0.25, fill = "lightblue", color = "#e9ecef" ,alpha = 0.95) +
  #Define as legendas do eixo X e Y
- labs(title = "Histograma de x7", x = "x7", y = "Frequência") +
+ labs(title = "Histograma de x1", x = "x1", y = "Frequência") +
  #Define os limites do eixo X
  scale_x_continuous(breaks = seq(floor(min(dados$x1)), ceiling(max(dados$x1)), by = 0.5)) +
 

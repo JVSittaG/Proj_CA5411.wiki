@@ -190,20 +190,20 @@ ks_x2 <- ks.test(dados$x7, "pnorm", mean(dados$x7), sd(dados$x7))
 
 cat("Resultados dos testes de Shapiro-Wilk :\n")
 cat("p-valor de x1:", resultado_x1$p.value, "\n")
-cat("p-valor de x2:", resultado_x2$p.value, "\n")
+cat("p-valor de x7:", resultado_x2$p.value, "\n")
 
 cat("Resultados dos testes de Kolmogorov Smirnov :\n")
 cat("p-valor de x1:", ks_x1$p.value, "\n")
-cat("p-valor de x2:", ks_x2$p.value, "\n")
+cat("p-valor de x7:", ks_x2$p.value, "\n")
 ```
 
 **Resultados dos testes de Shapiro-Wilk:**
 *   p-valor de x1: 0.07184346
-*   p-valor de x2: 0.03034698
+*   p-valor de x7: 0.03034698
 
 **Resultados dos testes de Kolmogorov-Smirnov:**
 *   p-valor de x1: 0.4010481
-*   p-valor de x2: 0.7789939
+*   p-valor de x7: 0.7789939
 
 No teste de normalidade, embora o dataset seja pequeno (onde teoricamente o teste de Shapiro-Wilk seria mais indicado), os p-valores de X1 e X7 apresentam discrepâncias significativas em relação ao teste de Kolmogorov-Smirnov. Enquanto os resultados do Shapiro-Wilk indicam que X1 e X7 não parecem seguir uma distribuição normal, os resultados do Kolmogorov-Smirnov sugerem que há evidências de que os dados seguem uma distribuição normal.
 

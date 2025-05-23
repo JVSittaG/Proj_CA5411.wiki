@@ -138,12 +138,12 @@ print(ggplot(dados, aes(x = x1)) +
   geom_histogram(aes(y = ..density..), binwidth = 0.5, fill = "lightblue", color = "black", alpha = 0.95) +
   geom_density(color = "red", size = 1.2) +
   labs(title = "Histograma e Densidade de x1", x = "x1", y = "Densidade") +
-  theme_minimal())
+  theme_ipsum())
 
 #Histograma e densidade para x7
 print(ggplot(dados, aes(x = x7)) +
   geom_histogram(aes(y = ..density..), binwidth = 0.5, fill = "lightgreen", color = "black", alpha = 0.95) +
   geom_density(color = "blue", size = 1.2) +
   labs(title = "Histograma e Densidade de x7", x = "x7", y = "Densidade") +
-  theme_minimal())
+  theme_ipsum())
 ```

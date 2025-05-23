@@ -1,6 +1,3 @@
-Welcome to the Proj_CA5411 wiki!
-
-
 Importando bibliotecas, abrindo o Arquivo e realizando os tratamentos necessários:
 ```r
 library(ggplot2)
@@ -11,7 +8,7 @@ dados$x7 <- as.numeric(dados$x7)
 dados$x1 <- as.numeric(dados$x1)
 ```
 
-Exercício A:
+# Média, variância, desvio padrão e mediana para x e y.
 
 ```r
 #A)
@@ -44,12 +41,20 @@ cat("Variância:", var_x7, "\n")
 cat("Desvio Padrão:", dp_x7, "\n")
 cat("Mediana:", mediana_x7, "\n")
 ```
-<div align="center">
-<img src= https://github.com/user-attachments/assets/f7f8f333-86c2-436b-8840-828d38d9ecc6/>
-</div>
 
+**Para X1:**
+*   Média: -0.206674
+*   Variância: 1.032471
+*   Desvio Padrão: 1.016106
+*   Mediana: -0.1929705
 
-Exercicio B:
+**Para X7:**
+*   Média: -0.587026
+*   Variância: 1.003967
+*   Desvio Padrão: 1.001981
+*   Mediana: -0.5842048
+
+# O histograma de x e y.
 
 ```r
 #B)
@@ -59,7 +64,7 @@ print(ggplot(dados, aes(x = x1)) +
  #Cria o grafico
  geom_histogram(binwidth = 0.25, fill = "lightblue", color = "#e9ecef" ,alpha = 0.95) +
  #Define as legendas do eixo X e Y
- labs(title = "Histograma de x1", x = "x1", y = "Frequência") +
+ labs(title = "Histograma de x7", x = "x7", y = "Frequência") +
  #Define os limites do eixo X
  scale_x_continuous(breaks = seq(floor(min(dados$x1)), ceiling(max(dados$x1)), by = 0.5)) +
 
@@ -89,7 +94,7 @@ print(ggplot(dados, aes(x = x7)) +
 <img src=https://github.com/user-attachments/assets/6c129677-a4db-4a29-af22-5f887d4c9fe6/>
 </div>
 
-Exercicio C:
+# O boxplot de x e y.
 
 ```r
 #C)
@@ -120,7 +125,8 @@ print(ggplot(dados, aes(x = "", y = x7)) +
 <img src= https://github.com/user-attachments/assets/0fa32fc3-6629-4f02-893f-a4c95e2e69c5/>
 </div>
 
-Exercicio D:
+# O coeficiente de correlação de x e y.
+
 ```r
 #D)
 #Correlacao de Pearson
@@ -128,12 +134,13 @@ correlacao <- cor(dados$x1, dados$x7)
 cat("Coeficiente de correlação de Pearson entre x1 e x7:", correlacao, "\n")
 ```
 
-<div align="center">
-<img src= https://github.com/user-attachments/assets/030b0847-1c19-4a2d-b921-fa12ae4bf7ef/>
-</div>
 
-Exercicio E:
+*   Coeficiente de correlação de Pearson entre x1 e x7: 0.9355275
+
+# Fazer o teste de normalidade para  y e x.
+
 ```r
+
 #E)
 #Teste de Shapiro-Wilk para x1
 resultado_x1 <- shapiro.test(dados$x1)
@@ -156,11 +163,17 @@ cat("Resultados dos testes de Kolmogorov Smirnov :\n")
 cat("p-valor de x1:", ks_x1$p.value, "\n")
 cat("p-valor de x2:", ks_x2$p.value, "\n")
 ```
-<div align="center">
-<img src= https://github.com/user-attachments/assets/0fbca82a-b3b2-47e1-8f66-6ee4bf60242f/>
-</div>
 
-Exercicio F:
+**Resultados dos testes de Shapiro-Wilk:**
+*   p-valor de x1: 0.07184346
+*   p-valor de x2: 0.03034698
+
+**Resultados dos testes de Kolmogorov-Smirnov:**
+*   p-valor de x1: 0.4010481
+*   p-valor de x2: 0.7789939
+
+
+# Fazer o gráfico de densidade junto com o histograma para as variáveis x e y.
 ```r
 #F)
 #Histograma e densidade para x1

@@ -1,4 +1,7 @@
-Importando bibliotecas, abrindo o Arquivo e realizando os tratamentos necessários:
+Após baixar o dataset, abrimos o arquivo e transformamos manualmente todas as colunas em texto para evitar qualquer perda de dados.
+
+Importamos as bibliotecas, abrimos o arquivo e realizamos os tratamentos necessários, convertendo as colunas para o formato numérico nas variáveis que vamos utilizar.
+
 ```r
 library(ggplot2)
 library(hrbrthemes)
@@ -54,6 +57,16 @@ cat("Mediana:", mediana_x7, "\n")
 *   Desvio Padrão: 1.001981
 *   Mediana: -0.5842048
 
+É importante observar que:
+* A média e a mediana, tanto de X1 quanto de X7, apresentam resultados muito parecidos, o que indica uma distribuição simétrica, ou muito semelhante, e a presença de poucos outliers.
+
+* Os resultados do desvio padrão e da variância indicam que os dados não são muito dispersos.
+
+* Analisando as médias, a resolução do Exercício B mostrará como os valores realmente estão centrados perto de zero, por meio da visualização dos histogramas.
+
+* Analisando as medianas, a resolução do Exercício C comprovará esses valores com a visualização dos boxplots.
+
+
 # O histograma de x e y.
 
 ```r
@@ -94,6 +107,12 @@ print(ggplot(dados, aes(x = x7)) +
 <img src=https://github.com/user-attachments/assets/6c129677-a4db-4a29-af22-5f887d4c9fe6/>
 </div>
 
+Sobre os histogramas, confirma-se nossa observação de que:
+* Os dados realmente estão centrados perto de zero;
+
+* Há poucos outliers, e suas influências não são significativas.
+
+
 # O boxplot de x e y.
 
 ```r
@@ -125,6 +144,11 @@ print(ggplot(dados, aes(x = "", y = x7)) +
 <img src= https://github.com/user-attachments/assets/0fa32fc3-6629-4f02-893f-a4c95e2e69c5/>
 </div>
 
+Sobre os boxplots, confirma-se nossa observação de que:
+* As médias também estão centradas perto de zero;
+
+* Não há muita dispersão entre o primeiro e o terceiro quartil.
+
 # O coeficiente de correlação de x e y.
 
 ```r
@@ -136,6 +160,9 @@ cat("Coeficiente de correlação de Pearson entre x1 e x7:", correlacao, "\n")
 
 
 *   Coeficiente de correlação de Pearson entre x1 e x7: 0.9355275
+
+Quanto ao coeficiente de correlação, observamos um valor maior que 0,9, o que indica uma forte correlação, ou seja, as variações em X1 e X7 "andam juntas".
+
 
 # Fazer o teste de normalidade para  y e x.
 
@@ -171,6 +198,8 @@ cat("p-valor de x2:", ks_x2$p.value, "\n")
 **Resultados dos testes de Kolmogorov-Smirnov:**
 *   p-valor de x1: 0.4010481
 *   p-valor de x2: 0.7789939
+
+No teste de normalidade, embora o dataset seja pequeno (onde teoricamente o teste de Shapiro-Wilk seria mais indicado), os p-valores de X1 e X7 apresentam discrepâncias significativas em relação ao teste de Kolmogorov-Smirnov. Enquanto os resultados do Shapiro-Wilk indicam que X1 e X7 não parecem seguir uma distribuição normal, os resultados do Kolmogorov-Smirnov sugerem que há evidências de que os dados seguem uma distribuição normal.
 
 
 # Fazer o gráfico de densidade junto com o histograma para as variáveis x e y.

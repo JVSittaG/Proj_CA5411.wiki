@@ -1,3 +1,9 @@
+Alunos: 
+
+João Vitor Sitta Giopatto RA: 22.123.054-3
+
+Willian Verenka Oliveira Silva RA: 22.124.081-5
+
 Após baixar o dataset, abrimos o arquivo e transformamos manualmente todas as colunas em texto para evitar qualquer perda de dados.
 
 Importamos as bibliotecas, abrimos o arquivo e realizamos os tratamentos necessários, convertendo as colunas para o formato numérico nas variáveis que vamos utilizar.

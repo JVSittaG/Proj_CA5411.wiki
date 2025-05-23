@@ -44,6 +44,8 @@ cat("Variância:", var_x7, "\n")
 cat("Desvio Padrão:", dp_x7, "\n")
 cat("Mediana:", mediana_x7, "\n")
 ```
+![Image](https://github.com/user-attachments/assets/f7f8f333-86c2-436b-8840-828d38d9ecc6)
+
 
 
 Exercicio B:
@@ -60,9 +62,14 @@ print(ggplot(dados, aes(x = x1)) +
  #Define os limites do eixo X
  scale_x_continuous(breaks = seq(floor(min(dados$x1)), ceiling(max(dados$x1)), by = 0.5)) +
 
+
  theme_ipsum()
 )
+```
+![Image](https://github.com/user-attachments/assets/f9917543-7df4-4016-b3ee-44524ffa5139)
 
+
+```r
 #Histograma de x7
 print(ggplot(dados, aes(x = x7)) +
  #Cria o grafico
@@ -75,6 +82,8 @@ print(ggplot(dados, aes(x = x7)) +
  theme_ipsum()
 )
 ```
+![Image](https://github.com/user-attachments/assets/6c129677-a4db-4a29-af22-5f887d4c9fe6)
+
 
 Exercicio C:
 
@@ -87,7 +96,10 @@ print(ggplot(dados, aes(x = "", y = x1)) +
   labs(title = "Boxplot de x1", x = NULL, y = "x1") +
   theme_ipsum()
   )
+```
+![Image](https://github.com/user-attachments/assets/2f18ab23-2496-4bad-ada6-13d7169b75a9)
 
+```r
 #Boxplot de x7
 print(ggplot(dados, aes(x = "", y = x7)) +
   geom_boxplot(fill = "lightgreen", color = "black", width = 0.2, outlier.shape = 16, outlier.size = 2) +
@@ -96,6 +108,7 @@ print(ggplot(dados, aes(x = "", y = x7)) +
   theme_ipsum() 
   )
 ```
+![Image](https://github.com/user-attachments/assets/0fa32fc3-6629-4f02-893f-a4c95e2e69c5)
 
 Exercicio D:
 ```r
@@ -104,6 +117,8 @@ Exercicio D:
 correlacao <- cor(dados$x1, dados$x7)
 cat("Coeficiente de correlação de Pearson entre x1 e x7:", correlacao, "\n")
 ```
+![Image](https://github.com/user-attachments/assets/030b0847-1c19-4a2d-b921-fa12ae4bf7ef)
+
 
 Exercicio E:
 ```r
@@ -129,6 +144,7 @@ cat("Resultados dos testes de Kolmogorov Smirnov :\n")
 cat("p-valor de x1:", ks_x1$p.value, "\n")
 cat("p-valor de x2:", ks_x2$p.value, "\n")
 ```
+![Image](https://github.com/user-attachments/assets/0fbca82a-b3b2-47e1-8f66-6ee4bf60242f)
 
 Exercicio F:
 ```r
@@ -139,7 +155,11 @@ print(ggplot(dados, aes(x = x1)) +
   geom_density(color = "red", size = 1.2) +
   labs(title = "Histograma e Densidade de x1", x = "x1", y = "Densidade") +
   theme_ipsum())
+```
+![Image](https://github.com/user-attachments/assets/66798735-3d25-4962-bb7e-23bacc2fe52c)
 
+
+```r
 #Histograma e densidade para x7
 print(ggplot(dados, aes(x = x7)) +
   geom_histogram(aes(y = ..density..), binwidth = 0.5, fill = "lightgreen", color = "black", alpha = 0.95) +
@@ -147,3 +167,4 @@ print(ggplot(dados, aes(x = x7)) +
   labs(title = "Histograma e Densidade de x7", x = "x7", y = "Densidade") +
   theme_ipsum())
 ```
+![Image](https://github.com/user-attachments/assets/16e68ee0-cf4b-4a6a-ba85-2c714481f495)
